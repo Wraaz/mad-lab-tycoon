@@ -1,12 +1,14 @@
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local Remotes = ReplicatedStorage:WaitForChild("Remotes")
-local AddResource = Remotes:WaitForChild("AddResource") -- 👈 pas de require !
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
 
-local UserInputService = game:GetService("UserInputService")
+local mainUI = playerGui:WaitForChild("MainUI")
+local mainFrame = mainUI:WaitForChild("MainFrame")
+local clickButton = mainFrame:WaitForChild("ClickButton")
 
-UserInputService.InputBegan:Connect(function(input, gameProcessed)
-	if gameProcessed then return end
-	if input.UserInputType == Enum.UserInputType.MouseButton1 then
-		AddResource:FireServer()
-	end
+local AddResource = game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("AddResource")
+
+clickButton.MouseButton1Click:Connect(function()
+	AddResource:FireServer("Slime", 1)
 end)
+

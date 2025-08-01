@@ -6,20 +6,43 @@
       "$className": "ReplicatedStorage",
       "Shared": {
         "$path": "src/Shared"
-      }
-    },
-    "ServerScriptService": {
-      "$className": "ServerScriptService",
-      "Server": {
-        "$path": "src/Server"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "$path": "src/Shared/Remotes"
       }
     },
     "StarterPlayer": {
       "$className": "StarterPlayer",
       "StarterPlayerScripts": {
-        "Client": {
-          "$path": "src/Client"
+        "$className": "StarterPlayerScripts",
+        "UI": {
+          "$path": "src/Client/UI"
+        },
+        "ClickSystem.client": {
+          "$path": "src/Client/ClickSystem.client.lua"
+        },
+        "MainUI.client": {
+          "$path": "src/Client/UI/MainUI.client.lua"
         }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "ClickSystem": {
+        "$path": "src/Server/ClickSystem.server.lua"
+      },
+      "PotionSystem": {
+        "$path": "src/Server/PotionSystem.server.lua"
+      },
+      "ResourceManager": {
+        "$path": "src/Server/ResourceManager.server.lua"
+      },
+      "UpgradeSystem": {
+        "$path": "src/Server/UpgradeSystem.server.lua"
+      },
+      "RebirthSystem": {
+        "$path": "src/Server/RebirthSystem.server.lua"
       }
     }
   }

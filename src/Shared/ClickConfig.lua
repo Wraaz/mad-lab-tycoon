@@ -1,0 +1,3 @@
+return {
+            BaseClickValue = 1
+        }
